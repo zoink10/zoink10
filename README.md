@@ -1,6 +1,7 @@
 <!-- PROFILE PHOTO -->
 <p align="center">
-<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/33971b51-785b-4d81-b026-a9f312b81c31" />
+<img width="640" height="640" alt="image" src= "https://github.com/user-attachments/assets/5b0c2987-f0f4-4f57-ba7d-f7b168f9f798" />
+" />
 </p>
 
 <h1 align="center">Hi, I'm Axcel F. Licuanan ✨ </h1>
