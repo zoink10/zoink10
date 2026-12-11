@@ -37,7 +37,7 @@ New Era University
 <!-- CONTACT INFORMATION -->
 ## 📬 You May Reach Me At
 
-- 🔗 **LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/axcel-f-licuanan-a33b283b2)
+- 🔗 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/axcel-f-licuanan-a33b283b2/)
 - ✉️ **Email:** [axcellicuanan4@gmail.com](mailto:axcellicuanan4@gmail.com)
 
 ---
